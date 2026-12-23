@@ -1,6 +1,48 @@
+[client]
+toolbarMode = "minimal"
+
+[server]
+enableStaticServing = true
+
+[[theme.fontFaces]]
+family = "SVN-Retron 2000"
+url = "app/static/fonts/SVN-Retron2000.otf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "SVN-Determination Sans"
+url = "app/static/fonts/SVN-DeterminationSans.otf"
+weight = 400
+
 [theme]
-primaryColor = "#000080"
-backgroundColor = "#D4D8E0"
-secondaryBackgroundColor = "#C0C0C0"
-textColor = "#111111"
-font = "monospace"
+base = "light"
+primaryColor = "#1769C2"
+backgroundColor = "#D9DDE3"
+secondaryBackgroundColor = "#F5F6F8"
+textColor = "#1F2430"
+borderColor = "#B8BFCA"
+linkColor = "#1769C2"
+codeBackgroundColor = "#EDF0F4"
+codeTextColor = "#1F2430"
+font = "SVN-Determination Sans"
+headingFont = "SVN-Determination Sans"
+codeFont = "SVN-Determination Sans"
+baseFontSize = 15
+baseRadius = "8px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "0.5rem"
+paddingBottom = "0.5rem"
+
+[theme.sidebar]
+backgroundColor = "#F5F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F2430"
+borderColor = "#B8BFCA"
+primaryColor = "#1769C2"
+linkColor = "#1769C2"
+codeBackgroundColor = "#EDF0F4"
+codeTextColor = "#1F2430"
+paddingTop = "0.65rem"
+paddingBottom = "0.75rem"
